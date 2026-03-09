@@ -1,0 +1,67 @@
+name: school_appraisal_system
+description: "Professional Teacher Appraisal and Attendance System."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Backend & Auth
+  supabase_flutter: ^2.5.0
+
+  # Location & Permissions
+  geolocator: ^13.0.1
+  latlong2: ^0.9.1
+
+  # Connectivity
+  connectivity_plus: ^6.0.0
+
+  # UI & Icons
+  google_fonts: ^6.2.1
+  flutter_spinkit: ^5.2.1
+  font_awesome_flutter: ^10.7.0
+  cupertino_icons: ^1.0.8
+
+  # Export & File Handling
+  pdf: ^3.11.1
+  excel: ^4.0.0
+  path_provider: ^2.1.5
+  share_plus: ^10.1.0
+  google_generative_ai: ^0.4.0
+  flutter_dotenv: ^5.1.0
+
+  # Persistence & Maps
+  shared_preferences: ^2.2.0
+  flutter_map: ^7.0.2
+
+  screenshot: ^3.0.0
+  printing: ^5.13.2
+  qr_flutter: ^4.1.0
+  google_maps_flutter: ^2.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.14.1"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
+    # If your icon is exactly at this path, it's covered by the folder declaration above.
+
+# --- ICON CONFIGURATION UPDATED ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon.png"
+  min_sdk_android: 21
+  # Added Adaptive Icon support for modern Android
+  adaptive_icon_background: "#000000" # Matches your Supabase Black theme
+  adaptive_icon_foreground: "assets/images/icon.png"
